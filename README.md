@@ -32,6 +32,7 @@
 - `工数目安：6h`
 - ファイル：[Fhase1_API.yml](https://github.com/myaaaapon/global-job-document/blob/main/Fhase1_API.yml)
 - 使用ツール：Swagger
+- 公開 URL：[API 一覧（Swagger UI）](https://myaaaapon.github.io/global-job-document/docs/)
 
 ---
 
